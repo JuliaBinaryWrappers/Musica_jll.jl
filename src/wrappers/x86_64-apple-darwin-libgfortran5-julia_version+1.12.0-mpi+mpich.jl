@@ -16,13 +16,13 @@ function __init__()
     JLLWrappers.@generate_init_header(libcxxwrap_julia_jll, NetCDF_jll, NetCDFF_jll, HDF5_jll, CompilerSupportLibraries_jll, MPICH_jll, MPIPreferences)
     JLLWrappers.@init_library_product(
         libmechanism_configuration,
-        "lib/libmechanism_configuration.2.0.0.dylib",
+        "lib/libmechanism_configuration.2.1.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libmusica,
-        "lib/libmusica.0.16.7.dylib",
+        "lib/libmusica.0.17.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
