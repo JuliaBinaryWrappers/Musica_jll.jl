@@ -1,172 +1,205 @@
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "0144ea163c8b686a6a4f37dd0beb3630ebe38b29"
+git-tree-sha1 = "9f2930eca3f2905389f79cd2e498c1c6b0c9a926"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "eb15e15722f45fdc2aacd6be52d05c9428b55297b00c1e340cae715d872f95de"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "4f4f1ff9577e0dcacc6978eff2bd7951dadd69827a1a8739b761623ab409e828"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "0144ea163c8b686a6a4f37dd0beb3630ebe38b29"
+git-tree-sha1 = "ce7701daa8039fb152b1678c710ac908684e056e"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "7877d8ec540d282d2aa2fb60fb4f51ba3160356d695271048b86b0644692c7b2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "f9cf9e8ae4498c2141dbf257b11346edfa7c0584"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "a3290be6183d8d61d108a19b328c207e84768a4f10039ed515af6708596c8af5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "a7152ab9467489727b20840e2502452f0e1fd3f7"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "f97113a73adf77f043a139db5e769e82dd31f1df658d44329b3aa13fd7ec49bd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "a976688801dcb039cdbbd42470bfa9b0237d6e08"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "d0108db3f1f1cfaaf53814765d871102805445ee6ee4162e7f9f29e375033a33"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "daadda3229f8cdf9ead294e4fa3c1bb80f0af4da"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "e77b05ff81c7b7ed6e42eb27baffd534f4dda3410e577775f0597a4d98200388"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "9f2930eca3f2905389f79cd2e498c1c6b0c9a926"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "eb15e15722f45fdc2aacd6be52d05c9428b55297b00c1e340cae715d872f95de"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "4f4f1ff9577e0dcacc6978eff2bd7951dadd69827a1a8739b761623ab409e828"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "0144ea163c8b686a6a4f37dd0beb3630ebe38b29"
+git-tree-sha1 = "ce7701daa8039fb152b1678c710ac908684e056e"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "7877d8ec540d282d2aa2fb60fb4f51ba3160356d695271048b86b0644692c7b2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "f9cf9e8ae4498c2141dbf257b11346edfa7c0584"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "a3290be6183d8d61d108a19b328c207e84768a4f10039ed515af6708596c8af5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "a7152ab9467489727b20840e2502452f0e1fd3f7"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "f97113a73adf77f043a139db5e769e82dd31f1df658d44329b3aa13fd7ec49bd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "a976688801dcb039cdbbd42470bfa9b0237d6e08"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "d0108db3f1f1cfaaf53814765d871102805445ee6ee4162e7f9f29e375033a33"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "daadda3229f8cdf9ead294e4fa3c1bb80f0af4da"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "e77b05ff81c7b7ed6e42eb27baffd534f4dda3410e577775f0597a4d98200388"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "9f2930eca3f2905389f79cd2e498c1c6b0c9a926"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "eb15e15722f45fdc2aacd6be52d05c9428b55297b00c1e340cae715d872f95de"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "4f4f1ff9577e0dcacc6978eff2bd7951dadd69827a1a8739b761623ab409e828"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "01787c356e7d532c2b2899dcbed487a93c13a779"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "36614b64b74c1f79dfd93ed7a32b998fa6f45ebe6945a413e02a706b3f84a94f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "01787c356e7d532c2b2899dcbed487a93c13a779"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "36614b64b74c1f79dfd93ed7a32b998fa6f45ebe6945a413e02a706b3f84a94f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "01787c356e7d532c2b2899dcbed487a93c13a779"
+git-tree-sha1 = "ce7701daa8039fb152b1678c710ac908684e056e"
 julia_version = "1.11.1"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "36614b64b74c1f79dfd93ed7a32b998fa6f45ebe6945a413e02a706b3f84a94f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "7877d8ec540d282d2aa2fb60fb4f51ba3160356d695271048b86b0644692c7b2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "f45b5186dff2e48504dd3b0dd57ecb93180f11f9"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "601038d544425f24e855e01f40fb61ef67934b9d99698a2e6846f221854ec23c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "f45b5186dff2e48504dd3b0dd57ecb93180f11f9"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "601038d544425f24e855e01f40fb61ef67934b9d99698a2e6846f221854ec23c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "f45b5186dff2e48504dd3b0dd57ecb93180f11f9"
+git-tree-sha1 = "f9cf9e8ae4498c2141dbf257b11346edfa7c0584"
 julia_version = "1.12.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "601038d544425f24e855e01f40fb61ef67934b9d99698a2e6846f221854ec23c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "a3290be6183d8d61d108a19b328c207e84768a4f10039ed515af6708596c8af5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "d6128c21fddb1b002d1e8c83bb700d3e5d0c63f9"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "6ff6df692ff3760c8785d3c02275098020dc6b2ebe7cdc64f17406da3d1ad26b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "d6128c21fddb1b002d1e8c83bb700d3e5d0c63f9"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "6ff6df692ff3760c8785d3c02275098020dc6b2ebe7cdc64f17406da3d1ad26b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "d6128c21fddb1b002d1e8c83bb700d3e5d0c63f9"
+git-tree-sha1 = "a7152ab9467489727b20840e2502452f0e1fd3f7"
 julia_version = "1.13.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "6ff6df692ff3760c8785d3c02275098020dc6b2ebe7cdc64f17406da3d1ad26b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "f97113a73adf77f043a139db5e769e82dd31f1df658d44329b3aa13fd7ec49bd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "3449832f0b6c0b609af7c3687abc28a33cbc2a81"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "dd218cc9668f3acb6a4b4e1d0baa02aae921e37b4758daf4a9d76b34451afb1b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "3449832f0b6c0b609af7c3687abc28a33cbc2a81"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "dd218cc9668f3acb6a4b4e1d0baa02aae921e37b4758daf4a9d76b34451afb1b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "3449832f0b6c0b609af7c3687abc28a33cbc2a81"
+git-tree-sha1 = "a976688801dcb039cdbbd42470bfa9b0237d6e08"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "macos"
 
     [[Musica.download]]
-    sha256 = "dd218cc9668f3acb6a4b4e1d0baa02aae921e37b4758daf4a9d76b34451afb1b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "d0108db3f1f1cfaaf53814765d871102805445ee6ee4162e7f9f29e375033a33"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "daadda3229f8cdf9ead294e4fa3c1bb80f0af4da"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "e77b05ff81c7b7ed6e42eb27baffd534f4dda3410e577775f0597a4d98200388"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44670faec11d142f0be2ab1eab7a7a0ddee29821"
+git-tree-sha1 = "1b1323767a7a52d5af4f7e30c2502a087c9bfd88"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -174,12 +207,77 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "3c46fd93eb351f8a0dd86bf84c48b177c9ba88fb0eb542ac4a5dc07f96add365"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "6796feabcbefe4e658a1e3870573e014bd43acfe49bb50bea005a8654cf17a95"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44670faec11d142f0be2ab1eab7a7a0ddee29821"
+git-tree-sha1 = "8390ef2a686626a5cd3655094f08b8a4a258422f"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "94f72e15b3d8581a9bf7341647cf43370d07a2980bcc3066aff4bacd286ae576"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b62e69cab8ed63e0645167467696c9a52398a0ea"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "503c53826b4ef27904840739183b3d88bf0af7ca61b7586aec4118303086572b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a9808c5c52a9040e227921aeaa600ecbc24b8c0d"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "31a1301212441a329d413d433c36ec9779247eb4b30ba33cdfdcc9b5a787beb1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "bcd771243c0f4fa93419ab6c31b95be09f3465e3"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b050e7ee4a75b484519aa63f0e8da02b9fa063a976f05a0bb1a646448e63dfa0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c21fc8b8707e67c2cef81e8deabde0e214b0531c"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6dcacfe63f1e3943270f25df8738a32e2adaeeb5b768f16a7188b44fe4123614"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1b1323767a7a52d5af4f7e30c2502a087c9bfd88"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -187,12 +285,77 @@ mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "3c46fd93eb351f8a0dd86bf84c48b177c9ba88fb0eb542ac4a5dc07f96add365"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "6796feabcbefe4e658a1e3870573e014bd43acfe49bb50bea005a8654cf17a95"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44670faec11d142f0be2ab1eab7a7a0ddee29821"
+git-tree-sha1 = "8390ef2a686626a5cd3655094f08b8a4a258422f"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "94f72e15b3d8581a9bf7341647cf43370d07a2980bcc3066aff4bacd286ae576"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b62e69cab8ed63e0645167467696c9a52398a0ea"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "503c53826b4ef27904840739183b3d88bf0af7ca61b7586aec4118303086572b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a9808c5c52a9040e227921aeaa600ecbc24b8c0d"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "31a1301212441a329d413d433c36ec9779247eb4b30ba33cdfdcc9b5a787beb1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "bcd771243c0f4fa93419ab6c31b95be09f3465e3"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b050e7ee4a75b484519aa63f0e8da02b9fa063a976f05a0bb1a646448e63dfa0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c21fc8b8707e67c2cef81e8deabde0e214b0531c"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6dcacfe63f1e3943270f25df8738a32e2adaeeb5b768f16a7188b44fe4123614"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1b1323767a7a52d5af4f7e30c2502a087c9bfd88"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -200,51 +363,12 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "3c46fd93eb351f8a0dd86bf84c48b177c9ba88fb0eb542ac4a5dc07f96add365"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "6796feabcbefe4e658a1e3870573e014bd43acfe49bb50bea005a8654cf17a95"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44670faec11d142f0be2ab1eab7a7a0ddee29821"
-julia_version = "1.10.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "3c46fd93eb351f8a0dd86bf84c48b177c9ba88fb0eb542ac4a5dc07f96add365"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d578acc624788a7e113575b0c6f18fb1d6552cd4"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "e705464bd3b03b519b8a0aa7c24aa069aa47c969a9faa8c9d86d279095cdcd94"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d578acc624788a7e113575b0c6f18fb1d6552cd4"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "e705464bd3b03b519b8a0aa7c24aa069aa47c969a9faa8c9d86d279095cdcd94"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d578acc624788a7e113575b0c6f18fb1d6552cd4"
+git-tree-sha1 = "8390ef2a686626a5cd3655094f08b8a4a258422f"
 julia_version = "1.11.1"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -252,51 +376,12 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "e705464bd3b03b519b8a0aa7c24aa069aa47c969a9faa8c9d86d279095cdcd94"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
+    sha256 = "94f72e15b3d8581a9bf7341647cf43370d07a2980bcc3066aff4bacd286ae576"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d578acc624788a7e113575b0c6f18fb1d6552cd4"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "e705464bd3b03b519b8a0aa7c24aa069aa47c969a9faa8c9d86d279095cdcd94"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b32cb0e4fa9b2bbabf95df0087618732856591f6"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "abc6ad2ebb64eac4c47887f4870477bb3d0bc151fa8e92a56bd0eca4e8dcab2c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b32cb0e4fa9b2bbabf95df0087618732856591f6"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "abc6ad2ebb64eac4c47887f4870477bb3d0bc151fa8e92a56bd0eca4e8dcab2c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b32cb0e4fa9b2bbabf95df0087618732856591f6"
+git-tree-sha1 = "b62e69cab8ed63e0645167467696c9a52398a0ea"
 julia_version = "1.12.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -304,51 +389,12 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "abc6ad2ebb64eac4c47887f4870477bb3d0bc151fa8e92a56bd0eca4e8dcab2c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "503c53826b4ef27904840739183b3d88bf0af7ca61b7586aec4118303086572b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b32cb0e4fa9b2bbabf95df0087618732856591f6"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "abc6ad2ebb64eac4c47887f4870477bb3d0bc151fa8e92a56bd0eca4e8dcab2c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce2257444cd2def5313316f4a28442cf9ac87df7"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "36b3803a556f74adcf7d5a58fb0427bd9a35767cebd778501b83821be36a91c8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce2257444cd2def5313316f4a28442cf9ac87df7"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "36b3803a556f74adcf7d5a58fb0427bd9a35767cebd778501b83821be36a91c8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce2257444cd2def5313316f4a28442cf9ac87df7"
+git-tree-sha1 = "a9808c5c52a9040e227921aeaa600ecbc24b8c0d"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -356,51 +402,12 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "36b3803a556f74adcf7d5a58fb0427bd9a35767cebd778501b83821be36a91c8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "31a1301212441a329d413d433c36ec9779247eb4b30ba33cdfdcc9b5a787beb1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ce2257444cd2def5313316f4a28442cf9ac87df7"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "36b3803a556f74adcf7d5a58fb0427bd9a35767cebd778501b83821be36a91c8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f4ff9ddeb20ee77e3f10db8f870d98da5cc315e8"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "e342662bcb187acad4791e28b624dc179ac877a8c2570094505484df27f8e212"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f4ff9ddeb20ee77e3f10db8f870d98da5cc315e8"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "e342662bcb187acad4791e28b624dc179ac877a8c2570094505484df27f8e212"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f4ff9ddeb20ee77e3f10db8f870d98da5cc315e8"
+git-tree-sha1 = "bcd771243c0f4fa93419ab6c31b95be09f3465e3"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -408,12 +415,77 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "e342662bcb187acad4791e28b624dc179ac877a8c2570094505484df27f8e212"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "b050e7ee4a75b484519aa63f0e8da02b9fa063a976f05a0bb1a646448e63dfa0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f4ff9ddeb20ee77e3f10db8f870d98da5cc315e8"
+git-tree-sha1 = "c21fc8b8707e67c2cef81e8deabde0e214b0531c"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6dcacfe63f1e3943270f25df8738a32e2adaeeb5b768f16a7188b44fe4123614"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1b1323767a7a52d5af4f7e30c2502a087c9bfd88"
+julia_version = "1.10.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6796feabcbefe4e658a1e3870573e014bd43acfe49bb50bea005a8654cf17a95"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8390ef2a686626a5cd3655094f08b8a4a258422f"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "94f72e15b3d8581a9bf7341647cf43370d07a2980bcc3066aff4bacd286ae576"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b62e69cab8ed63e0645167467696c9a52398a0ea"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "503c53826b4ef27904840739183b3d88bf0af7ca61b7586aec4118303086572b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a9808c5c52a9040e227921aeaa600ecbc24b8c0d"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "31a1301212441a329d413d433c36ec9779247eb4b30ba33cdfdcc9b5a787beb1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "bcd771243c0f4fa93419ab6c31b95be09f3465e3"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -421,12 +493,25 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "e342662bcb187acad4791e28b624dc179ac877a8c2570094505484df27f8e212"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "b050e7ee4a75b484519aa63f0e8da02b9fa063a976f05a0bb1a646448e63dfa0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fb7010c94c479aa3d479b31041639235f5629e42"
+git-tree-sha1 = "c21fc8b8707e67c2cef81e8deabde0e214b0531c"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6dcacfe63f1e3943270f25df8738a32e2adaeeb5b768f16a7188b44fe4123614"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff7ffaebe86ca0a7042ff78544c203dd5da33d75"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -434,12 +519,77 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "ea88aef00b32521df5336ae3f9ebc1cafc95c730569517be4c0a042935262fab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "00c06203f0e89c9066e2f783d6fb894b62694ad26177e1aa448d7a4da1869871"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fb7010c94c479aa3d479b31041639235f5629e42"
+git-tree-sha1 = "575e918c1650b3f30effbe221f4f094f5fb09448"
+julia_version = "1.11.1"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "e06d740f6ed56238a86ccddfc968ccef1c7c3c8469bfd745dd729342cd416446"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6a89dd6b66d552f0fa81e505799d8520253158fc"
+julia_version = "1.12.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b84e8fb36de53f412ac988137d2ed2e10d19b174228c40c135cbc61094b0c698"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f2c56d13bf8c51d3b6ccdcb5d30114640d44e04d"
+julia_version = "1.13.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "2280fdd1607fa518c676cbe4ff8af32f393ee74a351b5ba083db5ee965208bd3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "535d5c11b6754cd3c8a361607683935a3b4c4f4e"
+julia_version = "1.14.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d41b82ec5161f4088036e383d855f1abca279894ea96516103859e8748fd7bc7"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5cc904f02b39abfa7d7828289c7db4639cb2dc80"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bc8757d099a77ec3669c9001fdbd81c9e67936cea87d22faf6011d1f35e49764"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff7ffaebe86ca0a7042ff78544c203dd5da33d75"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -447,12 +597,77 @@ mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "ea88aef00b32521df5336ae3f9ebc1cafc95c730569517be4c0a042935262fab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "00c06203f0e89c9066e2f783d6fb894b62694ad26177e1aa448d7a4da1869871"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fb7010c94c479aa3d479b31041639235f5629e42"
+git-tree-sha1 = "575e918c1650b3f30effbe221f4f094f5fb09448"
+julia_version = "1.11.1"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "e06d740f6ed56238a86ccddfc968ccef1c7c3c8469bfd745dd729342cd416446"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6a89dd6b66d552f0fa81e505799d8520253158fc"
+julia_version = "1.12.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b84e8fb36de53f412ac988137d2ed2e10d19b174228c40c135cbc61094b0c698"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f2c56d13bf8c51d3b6ccdcb5d30114640d44e04d"
+julia_version = "1.13.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "2280fdd1607fa518c676cbe4ff8af32f393ee74a351b5ba083db5ee965208bd3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "535d5c11b6754cd3c8a361607683935a3b4c4f4e"
+julia_version = "1.14.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d41b82ec5161f4088036e383d855f1abca279894ea96516103859e8748fd7bc7"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5cc904f02b39abfa7d7828289c7db4639cb2dc80"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bc8757d099a77ec3669c9001fdbd81c9e67936cea87d22faf6011d1f35e49764"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff7ffaebe86ca0a7042ff78544c203dd5da33d75"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -460,38 +675,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "ea88aef00b32521df5336ae3f9ebc1cafc95c730569517be4c0a042935262fab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "00c06203f0e89c9066e2f783d6fb894b62694ad26177e1aa448d7a4da1869871"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad4e6eb375bba4e97687e71cef92d6d0425d307d"
-julia_version = "1.11.1"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "122945b90fad66715727153ed12ac42c7756c04da464f912f428dfee0db38ea2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad4e6eb375bba4e97687e71cef92d6d0425d307d"
-julia_version = "1.11.1"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "122945b90fad66715727153ed12ac42c7756c04da464f912f428dfee0db38ea2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad4e6eb375bba4e97687e71cef92d6d0425d307d"
+git-tree-sha1 = "575e918c1650b3f30effbe221f4f094f5fb09448"
 julia_version = "1.11.1"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -499,38 +688,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "122945b90fad66715727153ed12ac42c7756c04da464f912f428dfee0db38ea2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "e06d740f6ed56238a86ccddfc968ccef1c7c3c8469bfd745dd729342cd416446"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4ff7960817490d6487a9e0e723ba2363bb4ec666"
-julia_version = "1.12.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "a68a7ad416727be31ce1606578bec92cf04b1d633be3c01406d46356020b3514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4ff7960817490d6487a9e0e723ba2363bb4ec666"
-julia_version = "1.12.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "a68a7ad416727be31ce1606578bec92cf04b1d633be3c01406d46356020b3514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4ff7960817490d6487a9e0e723ba2363bb4ec666"
+git-tree-sha1 = "6a89dd6b66d552f0fa81e505799d8520253158fc"
 julia_version = "1.12.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -538,38 +701,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "a68a7ad416727be31ce1606578bec92cf04b1d633be3c01406d46356020b3514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "b84e8fb36de53f412ac988137d2ed2e10d19b174228c40c135cbc61094b0c698"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "13665ba2a7894ee5a7f969a492ce3319e3ce83f9"
-julia_version = "1.13.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "663800efffc19fe1259d12790ba871d92bda72d0f28e8470bb58576458b2b0dc"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "13665ba2a7894ee5a7f969a492ce3319e3ce83f9"
-julia_version = "1.13.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "663800efffc19fe1259d12790ba871d92bda72d0f28e8470bb58576458b2b0dc"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "13665ba2a7894ee5a7f969a492ce3319e3ce83f9"
+git-tree-sha1 = "f2c56d13bf8c51d3b6ccdcb5d30114640d44e04d"
 julia_version = "1.13.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -577,38 +714,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "663800efffc19fe1259d12790ba871d92bda72d0f28e8470bb58576458b2b0dc"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "2280fdd1607fa518c676cbe4ff8af32f393ee74a351b5ba083db5ee965208bd3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0668c25df84fd4f16c6be2307e9b9a5e238d1d41"
-julia_version = "1.14.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "67a95437fc6d76b58d412dd2f07630072a7c9dd00f5972ff0b9d1ed82313369d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "0668c25df84fd4f16c6be2307e9b9a5e238d1d41"
-julia_version = "1.14.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "67a95437fc6d76b58d412dd2f07630072a7c9dd00f5972ff0b9d1ed82313369d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "0668c25df84fd4f16c6be2307e9b9a5e238d1d41"
+git-tree-sha1 = "535d5c11b6754cd3c8a361607683935a3b4c4f4e"
 julia_version = "1.14.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -616,144 +727,201 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "67a95437fc6d76b58d412dd2f07630072a7c9dd00f5972ff0b9d1ed82313369d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "d41b82ec5161f4088036e383d855f1abca279894ea96516103859e8748fd7bc7"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "da2fd69d1d91d1b0a879826325feb87c036514e7"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5cc904f02b39abfa7d7828289c7db4639cb2dc80"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bc8757d099a77ec3669c9001fdbd81c9e67936cea87d22faf6011d1f35e49764"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "30babadc2cccdc79a815f8d911112b084030059f"
 julia_version = "1.12.0"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "84042fecb3aa9eb0ac8ff55c3470db0992edd96924e283a84d976f3f9b085219"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpiabi.tar.gz"
+    sha256 = "613310d6c725663b761831e8dc6706a1584c0b51b9a2ef56afc7ad0f895e783b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "da2fd69d1d91d1b0a879826325feb87c036514e7"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "84042fecb3aa9eb0ac8ff55c3470db0992edd96924e283a84d976f3f9b085219"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "da2fd69d1d91d1b0a879826325feb87c036514e7"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "84042fecb3aa9eb0ac8ff55c3470db0992edd96924e283a84d976f3f9b085219"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "da2fd69d1d91d1b0a879826325feb87c036514e7"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "84042fecb3aa9eb0ac8ff55c3470db0992edd96924e283a84d976f3f9b085219"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "42684ea9411f6c8936f96a9343c238c5f16fe810"
+git-tree-sha1 = "be8c9264b33e803d8e3f482a72ce405ac4a2849d"
 julia_version = "1.13.0"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "aaccf861b26c0b8cb11d307c2f8e2d837a1e86268569ac5077904789c86c8db2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpiabi.tar.gz"
+    sha256 = "fc48af0eff9e0f5e79dce4546ca045ba2577868fe1f9d71b19d72660c4e5a3ec"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "42684ea9411f6c8936f96a9343c238c5f16fe810"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "aaccf861b26c0b8cb11d307c2f8e2d837a1e86268569ac5077904789c86c8db2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "42684ea9411f6c8936f96a9343c238c5f16fe810"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "aaccf861b26c0b8cb11d307c2f8e2d837a1e86268569ac5077904789c86c8db2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "42684ea9411f6c8936f96a9343c238c5f16fe810"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "aaccf861b26c0b8cb11d307c2f8e2d837a1e86268569ac5077904789c86c8db2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "aarch64"
-git-tree-sha1 = "abe7aaead0e410f3c7e8f93ffe9ce61e37bd1feb"
+git-tree-sha1 = "93ddc3ce6ce69492f22344b2e54a1e6521e9863f"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "c7e6c30e4ec7563caef92fbbe4db55b4745f413ad55d1bb4e1b48f7218dd8a42"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpiabi.tar.gz"
+    sha256 = "9fe725f3073e8e03754e0a1a54efd0a884fae3a4fdbdaa0e07f6edfae7fdc094"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "abe7aaead0e410f3c7e8f93ffe9ce61e37bd1feb"
+git-tree-sha1 = "8cd814ebbe05dcc0baf39945b19bf3f9243e9438"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "0756a886e0c72a31c4fc454c8f5600a7ed735e7de468a22a208aa81dcf1278a2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "30babadc2cccdc79a815f8d911112b084030059f"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "613310d6c725663b761831e8dc6706a1584c0b51b9a2ef56afc7ad0f895e783b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "be8c9264b33e803d8e3f482a72ce405ac4a2849d"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "fc48af0eff9e0f5e79dce4546ca045ba2577868fe1f9d71b19d72660c4e5a3ec"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "93ddc3ce6ce69492f22344b2e54a1e6521e9863f"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "c7e6c30e4ec7563caef92fbbe4db55b4745f413ad55d1bb4e1b48f7218dd8a42"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpich.tar.gz"
+    sha256 = "9fe725f3073e8e03754e0a1a54efd0a884fae3a4fdbdaa0e07f6edfae7fdc094"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "abe7aaead0e410f3c7e8f93ffe9ce61e37bd1feb"
+git-tree-sha1 = "8cd814ebbe05dcc0baf39945b19bf3f9243e9438"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "0756a886e0c72a31c4fc454c8f5600a7ed735e7de468a22a208aa81dcf1278a2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "30babadc2cccdc79a815f8d911112b084030059f"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "613310d6c725663b761831e8dc6706a1584c0b51b9a2ef56afc7ad0f895e783b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "be8c9264b33e803d8e3f482a72ce405ac4a2849d"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "fc48af0eff9e0f5e79dce4546ca045ba2577868fe1f9d71b19d72660c4e5a3ec"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "93ddc3ce6ce69492f22344b2e54a1e6521e9863f"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "c7e6c30e4ec7563caef92fbbe4db55b4745f413ad55d1bb4e1b48f7218dd8a42"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "9fe725f3073e8e03754e0a1a54efd0a884fae3a4fdbdaa0e07f6edfae7fdc094"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "aarch64"
-git-tree-sha1 = "abe7aaead0e410f3c7e8f93ffe9ce61e37bd1feb"
+git-tree-sha1 = "8cd814ebbe05dcc0baf39945b19bf3f9243e9438"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "0756a886e0c72a31c4fc454c8f5600a7ed735e7de468a22a208aa81dcf1278a2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "30babadc2cccdc79a815f8d911112b084030059f"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "613310d6c725663b761831e8dc6706a1584c0b51b9a2ef56afc7ad0f895e783b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "be8c9264b33e803d8e3f482a72ce405ac4a2849d"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "fc48af0eff9e0f5e79dce4546ca045ba2577868fe1f9d71b19d72660c4e5a3ec"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "93ddc3ce6ce69492f22344b2e54a1e6521e9863f"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "c7e6c30e4ec7563caef92fbbe4db55b4745f413ad55d1bb4e1b48f7218dd8a42"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.aarch64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "9fe725f3073e8e03754e0a1a54efd0a884fae3a4fdbdaa0e07f6edfae7fdc094"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "aarch64"
+git-tree-sha1 = "8cd814ebbe05dcc0baf39945b19bf3f9243e9438"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "0756a886e0c72a31c4fc454c8f5600a7ed735e7de468a22a208aa81dcf1278a2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.aarch64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9fb61064319d53134ac7a0f6439c82f3f0a078d"
+git-tree-sha1 = "36a1746d8fd1fda3e71abeec02ae5f6f4cac09ca"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -761,12 +929,77 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "6baf7f004c3995a13a1132620d4af06abd5e17af6f8e369e54cb3df6c2fb702b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "b7a8f708ce62e04e755ecdad84f9f0e9a4b0bc694640224da167abb0c364f67c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9fb61064319d53134ac7a0f6439c82f3f0a078d"
+git-tree-sha1 = "210d6175f09378e8f41937f8494e81bbe69606fa"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "9be3951c49b2d8b1579481679bf246fafbbde891854e6dda447043a7ec61a5b5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "efcbe8ec7e1bbb30bf1b655752973c46727062e1"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b377a0a4cd15ff6a79086c33b4428e56b28bcd34abc3842b8380fe746d82df59"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7030082436b121bdbabc5591b4e2d2989363d22c"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b7ba3bf5e33914cb9ea178f1c5acd5a0c1594c29bad07e9d9a23034d1d439e7a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0b5650b854ecb65f4b9aa0f32b766a454f09486c"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c0b39c387d9a9fe8977f1562448d601f07b37d632a1c0441759fd9191f5475b0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b5b79be81fc393fe4f142907db3b66ae9a91fd82"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "f15debfa1d15ac7a64352acb8ffddf79e351f2d442eb2ff6fee92501884fffa9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "36a1746d8fd1fda3e71abeec02ae5f6f4cac09ca"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -774,12 +1007,77 @@ mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "6baf7f004c3995a13a1132620d4af06abd5e17af6f8e369e54cb3df6c2fb702b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "b7a8f708ce62e04e755ecdad84f9f0e9a4b0bc694640224da167abb0c364f67c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9fb61064319d53134ac7a0f6439c82f3f0a078d"
+git-tree-sha1 = "210d6175f09378e8f41937f8494e81bbe69606fa"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "9be3951c49b2d8b1579481679bf246fafbbde891854e6dda447043a7ec61a5b5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "efcbe8ec7e1bbb30bf1b655752973c46727062e1"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b377a0a4cd15ff6a79086c33b4428e56b28bcd34abc3842b8380fe746d82df59"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7030082436b121bdbabc5591b4e2d2989363d22c"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b7ba3bf5e33914cb9ea178f1c5acd5a0c1594c29bad07e9d9a23034d1d439e7a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0b5650b854ecb65f4b9aa0f32b766a454f09486c"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c0b39c387d9a9fe8977f1562448d601f07b37d632a1c0441759fd9191f5475b0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b5b79be81fc393fe4f142907db3b66ae9a91fd82"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "f15debfa1d15ac7a64352acb8ffddf79e351f2d442eb2ff6fee92501884fffa9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "36a1746d8fd1fda3e71abeec02ae5f6f4cac09ca"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -787,12 +1085,77 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "6baf7f004c3995a13a1132620d4af06abd5e17af6f8e369e54cb3df6c2fb702b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "b7a8f708ce62e04e755ecdad84f9f0e9a4b0bc694640224da167abb0c364f67c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b9fb61064319d53134ac7a0f6439c82f3f0a078d"
+git-tree-sha1 = "210d6175f09378e8f41937f8494e81bbe69606fa"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "9be3951c49b2d8b1579481679bf246fafbbde891854e6dda447043a7ec61a5b5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "efcbe8ec7e1bbb30bf1b655752973c46727062e1"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b377a0a4cd15ff6a79086c33b4428e56b28bcd34abc3842b8380fe746d82df59"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "7030082436b121bdbabc5591b4e2d2989363d22c"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "b7ba3bf5e33914cb9ea178f1c5acd5a0c1594c29bad07e9d9a23034d1d439e7a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0b5650b854ecb65f4b9aa0f32b766a454f09486c"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c0b39c387d9a9fe8977f1562448d601f07b37d632a1c0441759fd9191f5475b0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b5b79be81fc393fe4f142907db3b66ae9a91fd82"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "f15debfa1d15ac7a64352acb8ffddf79e351f2d442eb2ff6fee92501884fffa9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "36a1746d8fd1fda3e71abeec02ae5f6f4cac09ca"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -800,51 +1163,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "6baf7f004c3995a13a1132620d4af06abd5e17af6f8e369e54cb3df6c2fb702b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "b7a8f708ce62e04e755ecdad84f9f0e9a4b0bc694640224da167abb0c364f67c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "73b6b3965b29430d38856cc05f2d1fe6953dd6d7"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "067edd0e9f1804687014309fbea183b6e9b4ffbcd0957f81af99399465980cf8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "73b6b3965b29430d38856cc05f2d1fe6953dd6d7"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "067edd0e9f1804687014309fbea183b6e9b4ffbcd0957f81af99399465980cf8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "73b6b3965b29430d38856cc05f2d1fe6953dd6d7"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "067edd0e9f1804687014309fbea183b6e9b4ffbcd0957f81af99399465980cf8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "73b6b3965b29430d38856cc05f2d1fe6953dd6d7"
+git-tree-sha1 = "210d6175f09378e8f41937f8494e81bbe69606fa"
 julia_version = "1.11.1"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -852,51 +1176,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "067edd0e9f1804687014309fbea183b6e9b4ffbcd0957f81af99399465980cf8"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "9be3951c49b2d8b1579481679bf246fafbbde891854e6dda447043a7ec61a5b5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7458ba9a8e4e1eda4e0281ffe8bdaebb09788cab"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "52a73e70e96ecad31a4d5599aee01ee7b58e998c463bacf099175a6ea691ca0d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7458ba9a8e4e1eda4e0281ffe8bdaebb09788cab"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "52a73e70e96ecad31a4d5599aee01ee7b58e998c463bacf099175a6ea691ca0d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7458ba9a8e4e1eda4e0281ffe8bdaebb09788cab"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "52a73e70e96ecad31a4d5599aee01ee7b58e998c463bacf099175a6ea691ca0d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7458ba9a8e4e1eda4e0281ffe8bdaebb09788cab"
+git-tree-sha1 = "efcbe8ec7e1bbb30bf1b655752973c46727062e1"
 julia_version = "1.12.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -904,51 +1189,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "52a73e70e96ecad31a4d5599aee01ee7b58e998c463bacf099175a6ea691ca0d"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "b377a0a4cd15ff6a79086c33b4428e56b28bcd34abc3842b8380fe746d82df59"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4a8a02c7507b00b3429c75962f04d97dbbc35e61"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "d089e954184c5b273b1bf4d3d0bd88a59ca04381fc8ec6254a4a6e1490288b24"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4a8a02c7507b00b3429c75962f04d97dbbc35e61"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "d089e954184c5b273b1bf4d3d0bd88a59ca04381fc8ec6254a4a6e1490288b24"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4a8a02c7507b00b3429c75962f04d97dbbc35e61"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "d089e954184c5b273b1bf4d3d0bd88a59ca04381fc8ec6254a4a6e1490288b24"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4a8a02c7507b00b3429c75962f04d97dbbc35e61"
+git-tree-sha1 = "7030082436b121bdbabc5591b4e2d2989363d22c"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -956,51 +1202,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "d089e954184c5b273b1bf4d3d0bd88a59ca04381fc8ec6254a4a6e1490288b24"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "b7ba3bf5e33914cb9ea178f1c5acd5a0c1594c29bad07e9d9a23034d1d439e7a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e4e131fe890999454fff36cb3e3117fcd7168e0b"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "60fc294606e68192def883903bbb47cd4c2a4e7a0db244efd95d48a945c9bc4f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "e4e131fe890999454fff36cb3e3117fcd7168e0b"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "60fc294606e68192def883903bbb47cd4c2a4e7a0db244efd95d48a945c9bc4f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "e4e131fe890999454fff36cb3e3117fcd7168e0b"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "60fc294606e68192def883903bbb47cd4c2a4e7a0db244efd95d48a945c9bc4f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "e4e131fe890999454fff36cb3e3117fcd7168e0b"
+git-tree-sha1 = "0b5650b854ecb65f4b9aa0f32b766a454f09486c"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1008,12 +1215,25 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "60fc294606e68192def883903bbb47cd4c2a4e7a0db244efd95d48a945c9bc4f"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.i686-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "c0b39c387d9a9fe8977f1562448d601f07b37d632a1c0441759fd9191f5475b0"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b5b79be81fc393fe4f142907db3b66ae9a91fd82"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "f15debfa1d15ac7a64352acb8ffddf79e351f2d442eb2ff6fee92501884fffa9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.i686-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bc610a0f7e2f13945ab1f5f065a7371080da7e94"
+git-tree-sha1 = "52cd96ab3f0ee27f6c40679f81da694b1eda55e3"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1021,12 +1241,77 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "13bd63e656dd9b04af16717f76759889c9533602e884e1cd28b26b67e033f038"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "6e0dc6be4c2e86f3ef201f5f5c148703c03192ffb168d65240f289dbe5888e38"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bc610a0f7e2f13945ab1f5f065a7371080da7e94"
+git-tree-sha1 = "8f0b1ff80d2b824a83823d6df0831b1bcdb1a154"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "2de10aeb4bfe9707206570ccd3df0fed9c4b7c91e03f3cf8bb79ffe8382022ef"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "15f3ba4290b7caccc8143db48d4be0c72e22ccb6"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "41acf880a0e904a7df3d69842ac88e6e0e7d882c6c6fb1ccba0234731b41e503"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "34aed8f0fc2192d4018d4b9c7e836f788138d654"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "cb5d11cdebadc50cd48e6422e55c7dbbcddf906e1f32ba3fa38ce8fc7a54a577"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "62769f37ae8c76a9181887ec7d1d7ff443f8c7fd"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c4712b95c2d056d84c713abcfe5531084eedf4c79b9872891af5f006ed32ab55"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5adf2f95d66e3082d44f56d7446b0c3396ad508b"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "fddec9f2708bc3ea8696f81a5eb68e24a8afcd7d5dcf43053605b0218a9fdf5a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "52cd96ab3f0ee27f6c40679f81da694b1eda55e3"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1034,12 +1319,77 @@ mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "13bd63e656dd9b04af16717f76759889c9533602e884e1cd28b26b67e033f038"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "6e0dc6be4c2e86f3ef201f5f5c148703c03192ffb168d65240f289dbe5888e38"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bc610a0f7e2f13945ab1f5f065a7371080da7e94"
+git-tree-sha1 = "8f0b1ff80d2b824a83823d6df0831b1bcdb1a154"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "2de10aeb4bfe9707206570ccd3df0fed9c4b7c91e03f3cf8bb79ffe8382022ef"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "15f3ba4290b7caccc8143db48d4be0c72e22ccb6"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "41acf880a0e904a7df3d69842ac88e6e0e7d882c6c6fb1ccba0234731b41e503"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "34aed8f0fc2192d4018d4b9c7e836f788138d654"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "cb5d11cdebadc50cd48e6422e55c7dbbcddf906e1f32ba3fa38ce8fc7a54a577"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "62769f37ae8c76a9181887ec7d1d7ff443f8c7fd"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c4712b95c2d056d84c713abcfe5531084eedf4c79b9872891af5f006ed32ab55"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5adf2f95d66e3082d44f56d7446b0c3396ad508b"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "fddec9f2708bc3ea8696f81a5eb68e24a8afcd7d5dcf43053605b0218a9fdf5a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "52cd96ab3f0ee27f6c40679f81da694b1eda55e3"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1047,12 +1397,77 @@ mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "13bd63e656dd9b04af16717f76759889c9533602e884e1cd28b26b67e033f038"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "6e0dc6be4c2e86f3ef201f5f5c148703c03192ffb168d65240f289dbe5888e38"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bc610a0f7e2f13945ab1f5f065a7371080da7e94"
+git-tree-sha1 = "8f0b1ff80d2b824a83823d6df0831b1bcdb1a154"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "2de10aeb4bfe9707206570ccd3df0fed9c4b7c91e03f3cf8bb79ffe8382022ef"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "15f3ba4290b7caccc8143db48d4be0c72e22ccb6"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "41acf880a0e904a7df3d69842ac88e6e0e7d882c6c6fb1ccba0234731b41e503"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "34aed8f0fc2192d4018d4b9c7e836f788138d654"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "cb5d11cdebadc50cd48e6422e55c7dbbcddf906e1f32ba3fa38ce8fc7a54a577"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "62769f37ae8c76a9181887ec7d1d7ff443f8c7fd"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c4712b95c2d056d84c713abcfe5531084eedf4c79b9872891af5f006ed32ab55"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5adf2f95d66e3082d44f56d7446b0c3396ad508b"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "fddec9f2708bc3ea8696f81a5eb68e24a8afcd7d5dcf43053605b0218a9fdf5a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "52cd96ab3f0ee27f6c40679f81da694b1eda55e3"
 julia_version = "1.10.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1060,51 +1475,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "13bd63e656dd9b04af16717f76759889c9533602e884e1cd28b26b67e033f038"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "6e0dc6be4c2e86f3ef201f5f5c148703c03192ffb168d65240f289dbe5888e38"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "88838316efe8e98cbcf864e9d788e6a1e5229fe0"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "aa42447b6004b24f09281221274621f9f50f0a36562d7a7d0eedc75782a11019"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "88838316efe8e98cbcf864e9d788e6a1e5229fe0"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "aa42447b6004b24f09281221274621f9f50f0a36562d7a7d0eedc75782a11019"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "88838316efe8e98cbcf864e9d788e6a1e5229fe0"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "aa42447b6004b24f09281221274621f9f50f0a36562d7a7d0eedc75782a11019"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "88838316efe8e98cbcf864e9d788e6a1e5229fe0"
+git-tree-sha1 = "8f0b1ff80d2b824a83823d6df0831b1bcdb1a154"
 julia_version = "1.11.1"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1112,51 +1488,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "aa42447b6004b24f09281221274621f9f50f0a36562d7a7d0eedc75782a11019"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "2de10aeb4bfe9707206570ccd3df0fed9c4b7c91e03f3cf8bb79ffe8382022ef"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a30f6073e8db1e5b00337a37c4e6118a72729f81"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "c60ea4fcbe0ff92d5d7b9788bc40e01ca2bbe1deaa1ba83cd5bf7db25e95abc3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a30f6073e8db1e5b00337a37c4e6118a72729f81"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "c60ea4fcbe0ff92d5d7b9788bc40e01ca2bbe1deaa1ba83cd5bf7db25e95abc3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a30f6073e8db1e5b00337a37c4e6118a72729f81"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "c60ea4fcbe0ff92d5d7b9788bc40e01ca2bbe1deaa1ba83cd5bf7db25e95abc3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a30f6073e8db1e5b00337a37c4e6118a72729f81"
+git-tree-sha1 = "15f3ba4290b7caccc8143db48d4be0c72e22ccb6"
 julia_version = "1.12.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1164,51 +1501,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "c60ea4fcbe0ff92d5d7b9788bc40e01ca2bbe1deaa1ba83cd5bf7db25e95abc3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "41acf880a0e904a7df3d69842ac88e6e0e7d882c6c6fb1ccba0234731b41e503"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6d37a2486638ccf17efa01ca4e7a6e5c0786284c"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "637cd3031c3a357a2fa81f8c46cd19551f71683b053d933dbe9c69df09192cf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "6d37a2486638ccf17efa01ca4e7a6e5c0786284c"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "637cd3031c3a357a2fa81f8c46cd19551f71683b053d933dbe9c69df09192cf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "6d37a2486638ccf17efa01ca4e7a6e5c0786284c"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "637cd3031c3a357a2fa81f8c46cd19551f71683b053d933dbe9c69df09192cf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "6d37a2486638ccf17efa01ca4e7a6e5c0786284c"
+git-tree-sha1 = "34aed8f0fc2192d4018d4b9c7e836f788138d654"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1216,51 +1514,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "637cd3031c3a357a2fa81f8c46cd19551f71683b053d933dbe9c69df09192cf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "cb5d11cdebadc50cd48e6422e55c7dbbcddf906e1f32ba3fa38ce8fc7a54a577"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6eddbd7a5f1654e0f2bb4afb20496185b6ae3bd"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "96f94ba10e605208a171ad2753f1fff1b8abe6c9bf2c08e573d641396895008a"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6eddbd7a5f1654e0f2bb4afb20496185b6ae3bd"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "96f94ba10e605208a171ad2753f1fff1b8abe6c9bf2c08e573d641396895008a"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6eddbd7a5f1654e0f2bb4afb20496185b6ae3bd"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "96f94ba10e605208a171ad2753f1fff1b8abe6c9bf2c08e573d641396895008a"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6eddbd7a5f1654e0f2bb4afb20496185b6ae3bd"
+git-tree-sha1 = "62769f37ae8c76a9181887ec7d1d7ff443f8c7fd"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1268,12 +1527,25 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "96f94ba10e605208a171ad2753f1fff1b8abe6c9bf2c08e573d641396895008a"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.powerpc64le-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "c4712b95c2d056d84c713abcfe5531084eedf4c79b9872891af5f006ed32ab55"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5adf2f95d66e3082d44f56d7446b0c3396ad508b"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "fddec9f2708bc3ea8696f81a5eb68e24a8afcd7d5dcf43053605b0218a9fdf5a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.powerpc64le-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "33c04e2f12ff8785273be83859f4e0c6d8817469"
+git-tree-sha1 = "e618077b14d6459bac3128685ecb15a5a5b0b85f"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1281,463 +1553,116 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "10bf8f4f9cb1f0a417829babe05141bdf52eca4dfc26b034b5cef07ecf6d5f57"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
+    sha256 = "2a865c785188525bd4e71640848c45e8ecdb5c196050563fb8a6bdda2704d563"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "33c04e2f12ff8785273be83859f4e0c6d8817469"
-julia_version = "1.13.0"
+git-tree-sha1 = "ffc22a937883967124269b87f5ebd0155d884cb2"
+julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
-mpi = "mpich"
+mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "10bf8f4f9cb1f0a417829babe05141bdf52eca4dfc26b034b5cef07ecf6d5f57"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
+    sha256 = "a2e3ba45178e8e91dd2d1f66a954605fd8cffeebe3a4d3d3e265fe3d4c3e954e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "33c04e2f12ff8785273be83859f4e0c6d8817469"
-julia_version = "1.13.0"
+git-tree-sha1 = "ab233e5ba09e25d65d5f481df1251e461aedcef9"
+julia_version = "1.15.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
+mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "10bf8f4f9cb1f0a417829babe05141bdf52eca4dfc26b034b5cef07ecf6d5f57"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "968490efc893f591f0499779b7c13ac4299d73eb1a2be4b500460b4a91c45de6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "33c04e2f12ff8785273be83859f4e0c6d8817469"
+git-tree-sha1 = "e618077b14d6459bac3128685ecb15a5a5b0b85f"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
-mpi = "openmpi"
+mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "10bf8f4f9cb1f0a417829babe05141bdf52eca4dfc26b034b5cef07ecf6d5f57"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "2a865c785188525bd4e71640848c45e8ecdb5c196050563fb8a6bdda2704d563"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1dc0d593efe2db53f780749f26a2ca5c5176a67c"
+git-tree-sha1 = "ffc22a937883967124269b87f5ebd0155d884cb2"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
-mpi = "mpiabi"
+mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "1c9963069f0c0343d06d550e52707f8d917273e6610a1689dfaa89761471fc5b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
+    sha256 = "a2e3ba45178e8e91dd2d1f66a954605fd8cffeebe3a4d3d3e265fe3d4c3e954e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1dc0d593efe2db53f780749f26a2ca5c5176a67c"
-julia_version = "1.14.0"
+git-tree-sha1 = "ab233e5ba09e25d65d5f481df1251e461aedcef9"
+julia_version = "1.15.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "1c9963069f0c0343d06d550e52707f8d917273e6610a1689dfaa89761471fc5b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
+    sha256 = "968490efc893f591f0499779b7c13ac4299d73eb1a2be4b500460b4a91c45de6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1dc0d593efe2db53f780749f26a2ca5c5176a67c"
-julia_version = "1.14.0"
+git-tree-sha1 = "e618077b14d6459bac3128685ecb15a5a5b0b85f"
+julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "1c9963069f0c0343d06d550e52707f8d917273e6610a1689dfaa89761471fc5b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "2a865c785188525bd4e71640848c45e8ecdb5c196050563fb8a6bdda2704d563"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1dc0d593efe2db53f780749f26a2ca5c5176a67c"
+git-tree-sha1 = "ffc22a937883967124269b87f5ebd0155d884cb2"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
-mpi = "openmpi"
+mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "1c9963069f0c0343d06d550e52707f8d917273e6610a1689dfaa89761471fc5b"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.riscv64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "a2e3ba45178e8e91dd2d1f66a954605fd8cffeebe3a4d3d3e265fe3d4c3e954e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
 [[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "343edda2aaa84b5281ddf215a5a0c16f5772bf9b"
-julia_version = "1.10.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "5da43a6513b4f3f04fe74d03f6d1a3fb9d7b86ac5dd165fac85c37a6342eaa59"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "343edda2aaa84b5281ddf215a5a0c16f5772bf9b"
-julia_version = "1.10.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "5da43a6513b4f3f04fe74d03f6d1a3fb9d7b86ac5dd165fac85c37a6342eaa59"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "343edda2aaa84b5281ddf215a5a0c16f5772bf9b"
-julia_version = "1.10.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "5da43a6513b4f3f04fe74d03f6d1a3fb9d7b86ac5dd165fac85c37a6342eaa59"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.10.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "d7c7c05aa56abf858dbb6546820c8506bb6e184e"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "4914e389dde27e8e511851b7f32274b27b2d4cb81d594dc41dd071b4af933356"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "d7c7c05aa56abf858dbb6546820c8506bb6e184e"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "4914e389dde27e8e511851b7f32274b27b2d4cb81d594dc41dd071b4af933356"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "d7c7c05aa56abf858dbb6546820c8506bb6e184e"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "4914e389dde27e8e511851b7f32274b27b2d4cb81d594dc41dd071b4af933356"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.11.1-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e8c80b42ca174eb5a5ef0babbfa54700955a8b9a"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "2191dc582402058db8dc022f0b7656c10c381c1cdbcd928c069b45588387b3ab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e8c80b42ca174eb5a5ef0babbfa54700955a8b9a"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "2191dc582402058db8dc022f0b7656c10c381c1cdbcd928c069b45588387b3ab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e8c80b42ca174eb5a5ef0babbfa54700955a8b9a"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "2191dc582402058db8dc022f0b7656c10c381c1cdbcd928c069b45588387b3ab"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.12.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "876599f32f0ac484258ab32708436fa7bfea66ec"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "031370e27d10d791fa4ec5c985e6d97b003bf703f11ec02d8f3f2260e3f24721"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "876599f32f0ac484258ab32708436fa7bfea66ec"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "031370e27d10d791fa4ec5c985e6d97b003bf703f11ec02d8f3f2260e3f24721"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "876599f32f0ac484258ab32708436fa7bfea66ec"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "031370e27d10d791fa4ec5c985e6d97b003bf703f11ec02d8f3f2260e3f24721"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.13.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "407907bea8bbaf943b8cc414189b54f0a3d78352"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "122778299aa7acb34588376c8c17f53db684e5b07127d6b28503a0c1bc6a10d2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "407907bea8bbaf943b8cc414189b54f0a3d78352"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "122778299aa7acb34588376c8c17f53db684e5b07127d6b28503a0c1bc6a10d2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "407907bea8bbaf943b8cc414189b54f0a3d78352"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "macos"
-
-    [[Musica.download]]
-    sha256 = "122778299aa7acb34588376c8c17f53db684e5b07127d6b28503a0c1bc6a10d2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-apple-darwin-libgfortran5-julia_version+1.14.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
+arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f535ac6dcd368f31426c9446198a3dc91c272e25"
-julia_version = "1.10.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "ced6f2742acbb18437dca7c539eeeb00dd73a912a6071caf15ff1cdb2a11f924"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f535ac6dcd368f31426c9446198a3dc91c272e25"
-julia_version = "1.10.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "ced6f2742acbb18437dca7c539eeeb00dd73a912a6071caf15ff1cdb2a11f924"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f535ac6dcd368f31426c9446198a3dc91c272e25"
-julia_version = "1.10.0"
+git-tree-sha1 = "ab233e5ba09e25d65d5f481df1251e461aedcef9"
+julia_version = "1.15.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "ced6f2742acbb18437dca7c539eeeb00dd73a912a6071caf15ff1cdb2a11f924"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "968490efc893f591f0499779b7c13ac4299d73eb1a2be4b500460b4a91c45de6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
 [[Musica]]
-arch = "x86_64"
+arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f535ac6dcd368f31426c9446198a3dc91c272e25"
-julia_version = "1.10.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "ced6f2742acbb18437dca7c539eeeb00dd73a912a6071caf15ff1cdb2a11f924"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2dbccd7cc3478e3706cbef9b7a3c06039b6e5e5a"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "88ab4cf0378afab5849bdc48ff9c336cf1b4746fa37e87fae5de05490bd831e6"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2dbccd7cc3478e3706cbef9b7a3c06039b6e5e5a"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "88ab4cf0378afab5849bdc48ff9c336cf1b4746fa37e87fae5de05490bd831e6"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2dbccd7cc3478e3706cbef9b7a3c06039b6e5e5a"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "88ab4cf0378afab5849bdc48ff9c336cf1b4746fa37e87fae5de05490bd831e6"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "2dbccd7cc3478e3706cbef9b7a3c06039b6e5e5a"
-julia_version = "1.11.1"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "88ab4cf0378afab5849bdc48ff9c336cf1b4746fa37e87fae5de05490bd831e6"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2b9595974c1054d49bf7eecc2b9cdb11c5661c9"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "837163bdab28fd648f62d1c38c627a484380664f7546ec763a88393249d9cafb"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2b9595974c1054d49bf7eecc2b9cdb11c5661c9"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "837163bdab28fd648f62d1c38c627a484380664f7546ec763a88393249d9cafb"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2b9595974c1054d49bf7eecc2b9cdb11c5661c9"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "837163bdab28fd648f62d1c38c627a484380664f7546ec763a88393249d9cafb"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2b9595974c1054d49bf7eecc2b9cdb11c5661c9"
-julia_version = "1.12.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "openmpi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "837163bdab28fd648f62d1c38c627a484380664f7546ec763a88393249d9cafb"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad38368c51d26da4e83e12b50e97150f418f67c2"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "10374d9f1cd98699c54c6c4a958710ce32272385f7aa00babebf7522a498a412"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad38368c51d26da4e83e12b50e97150f418f67c2"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "10374d9f1cd98699c54c6c4a958710ce32272385f7aa00babebf7522a498a412"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad38368c51d26da4e83e12b50e97150f418f67c2"
-julia_version = "1.13.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "10374d9f1cd98699c54c6c4a958710ce32272385f7aa00babebf7522a498a412"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ad38368c51d26da4e83e12b50e97150f418f67c2"
+git-tree-sha1 = "e618077b14d6459bac3128685ecb15a5a5b0b85f"
 julia_version = "1.13.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1745,51 +1670,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "10374d9f1cd98699c54c6c4a958710ce32272385f7aa00babebf7522a498a412"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "2a865c785188525bd4e71640848c45e8ecdb5c196050563fb8a6bdda2704d563"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
-arch = "x86_64"
+arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7ce8998b47eafd244913cd5e8f435514587dc31f"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "92c2c20cba8e9c9a7dd79c7d7fc3f68c3c65342d20772f96fea817b4901b363c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7ce8998b47eafd244913cd5e8f435514587dc31f"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "92c2c20cba8e9c9a7dd79c7d7fc3f68c3c65342d20772f96fea817b4901b363c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7ce8998b47eafd244913cd5e8f435514587dc31f"
-julia_version = "1.14.0"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "92c2c20cba8e9c9a7dd79c7d7fc3f68c3c65342d20772f96fea817b4901b363c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "7ce8998b47eafd244913cd5e8f435514587dc31f"
+git-tree-sha1 = "ffc22a937883967124269b87f5ebd0155d884cb2"
 julia_version = "1.14.0"
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -1797,12 +1683,535 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "92c2c20cba8e9c9a7dd79c7d7fc3f68c3c65342d20772f96fea817b4901b363c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-gnu-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "a2e3ba45178e8e91dd2d1f66a954605fd8cffeebe3a4d3d3e265fe3d4c3e954e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ab233e5ba09e25d65d5f481df1251e461aedcef9"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "968490efc893f591f0499779b7c13ac4299d73eb1a2be4b500460b4a91c45de6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.riscv64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "e644d328e2aa52fe8e0f7743fdc4f2d2b2e7280c"
+julia_version = "1.10.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "6f5cc0fa42eda1ac02b9b19733a00de6d63ee7023ca6e865aaa021aeca6020d5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "ac9d3a1207f8cd1a7b52c5a00c7d33587f7663a5"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "c04daa565c9629e67468d6a7a4c3d69c059ef906116b8a1ccc75178848d62eb3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "4f8c665e4b13519b4b799ec421d9fa88790cef71"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "5abb750aca4aceb008e56de892588f5200dd494e70268659966a4041105e85c2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "cd562f9653eb0587725fb5cef6beb936b522c431"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "ae62d8066533d0348820562adbace064da568d1d9a88c28f5aa7eb0b064933f5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "19a912a99773bd54971aaabca3a1c3fcb61389dd"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "1e59db247151e203ab3c1873c14a399a7f5e1df76e12f7d0ed6cb756b04d06dd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "df6504e33c5dfa502165a034615219597d9a1423"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "3724abac87f28334f225ff357cd868799b3b835542cf523fc50bdf3ff96154be"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "e644d328e2aa52fe8e0f7743fdc4f2d2b2e7280c"
+julia_version = "1.10.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "6f5cc0fa42eda1ac02b9b19733a00de6d63ee7023ca6e865aaa021aeca6020d5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "ac9d3a1207f8cd1a7b52c5a00c7d33587f7663a5"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "c04daa565c9629e67468d6a7a4c3d69c059ef906116b8a1ccc75178848d62eb3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "4f8c665e4b13519b4b799ec421d9fa88790cef71"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "5abb750aca4aceb008e56de892588f5200dd494e70268659966a4041105e85c2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "cd562f9653eb0587725fb5cef6beb936b522c431"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "ae62d8066533d0348820562adbace064da568d1d9a88c28f5aa7eb0b064933f5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "19a912a99773bd54971aaabca3a1c3fcb61389dd"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "1e59db247151e203ab3c1873c14a399a7f5e1df76e12f7d0ed6cb756b04d06dd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "df6504e33c5dfa502165a034615219597d9a1423"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "3724abac87f28334f225ff357cd868799b3b835542cf523fc50bdf3ff96154be"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "e644d328e2aa52fe8e0f7743fdc4f2d2b2e7280c"
+julia_version = "1.10.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "6f5cc0fa42eda1ac02b9b19733a00de6d63ee7023ca6e865aaa021aeca6020d5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "ac9d3a1207f8cd1a7b52c5a00c7d33587f7663a5"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "c04daa565c9629e67468d6a7a4c3d69c059ef906116b8a1ccc75178848d62eb3"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "4f8c665e4b13519b4b799ec421d9fa88790cef71"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "5abb750aca4aceb008e56de892588f5200dd494e70268659966a4041105e85c2"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "cd562f9653eb0587725fb5cef6beb936b522c431"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "ae62d8066533d0348820562adbace064da568d1d9a88c28f5aa7eb0b064933f5"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "19a912a99773bd54971aaabca3a1c3fcb61389dd"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "1e59db247151e203ab3c1873c14a399a7f5e1df76e12f7d0ed6cb756b04d06dd"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "df6504e33c5dfa502165a034615219597d9a1423"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "macos"
+
+    [[Musica.download]]
+    sha256 = "3724abac87f28334f225ff357cd868799b3b835542cf523fc50bdf3ff96154be"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-apple-darwin-libgfortran5-mpi+openmpi-julia_version+1.15.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f610e09f0cc5a0d31546a917c375303db2e081f2"
+git-tree-sha1 = "91cc4179b8e098e32bf7b8b6d1e18794a9217687"
+julia_version = "1.10.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d6d817598e29378d23a279ae491820d3bcbf64dd25f9f9a7900f667045d65a87"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8d5fb8ae96e7f84f023704f212711a7bed17d0e7"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "4eb258a7ec23ff9cb45ffe86526e49b44a4b2d8386e9b3ee65f3720cc381f982"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "19684c5a2deb6bba9dd6f74348602cdc002d27a3"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "39758c30f41a685e09595d7eda8e9c72377fec2b00928f0b40f3a8e77e96468e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff5c95d052fcdd63aaa1db26d49e96f077ebef42"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "0e828402443de3655507c5a8ebd4bfa45fbbb986eb7fdd400960f02fd8544595"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac4a4d4cfb0ed011736149875b6588c01a9fdc37"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6543f72d27055ac7c15e0c04e4d9383a0cd42133053d91a7eb129642e3037d24"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6999885414f36eab2db75d2863f1c53c800fc282"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "35681e2e8551e25d6156357e51e9967b71160fbdee57aa2f6208e597ce6bf87c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "91cc4179b8e098e32bf7b8b6d1e18794a9217687"
+julia_version = "1.10.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d6d817598e29378d23a279ae491820d3bcbf64dd25f9f9a7900f667045d65a87"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8d5fb8ae96e7f84f023704f212711a7bed17d0e7"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "4eb258a7ec23ff9cb45ffe86526e49b44a4b2d8386e9b3ee65f3720cc381f982"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "19684c5a2deb6bba9dd6f74348602cdc002d27a3"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "39758c30f41a685e09595d7eda8e9c72377fec2b00928f0b40f3a8e77e96468e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff5c95d052fcdd63aaa1db26d49e96f077ebef42"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "0e828402443de3655507c5a8ebd4bfa45fbbb986eb7fdd400960f02fd8544595"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac4a4d4cfb0ed011736149875b6588c01a9fdc37"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6543f72d27055ac7c15e0c04e4d9383a0cd42133053d91a7eb129642e3037d24"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6999885414f36eab2db75d2863f1c53c800fc282"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "35681e2e8551e25d6156357e51e9967b71160fbdee57aa2f6208e597ce6bf87c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "91cc4179b8e098e32bf7b8b6d1e18794a9217687"
+julia_version = "1.10.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d6d817598e29378d23a279ae491820d3bcbf64dd25f9f9a7900f667045d65a87"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8d5fb8ae96e7f84f023704f212711a7bed17d0e7"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "4eb258a7ec23ff9cb45ffe86526e49b44a4b2d8386e9b3ee65f3720cc381f982"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "19684c5a2deb6bba9dd6f74348602cdc002d27a3"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "39758c30f41a685e09595d7eda8e9c72377fec2b00928f0b40f3a8e77e96468e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff5c95d052fcdd63aaa1db26d49e96f077ebef42"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "0e828402443de3655507c5a8ebd4bfa45fbbb986eb7fdd400960f02fd8544595"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac4a4d4cfb0ed011736149875b6588c01a9fdc37"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6543f72d27055ac7c15e0c04e4d9383a0cd42133053d91a7eb129642e3037d24"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6999885414f36eab2db75d2863f1c53c800fc282"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "35681e2e8551e25d6156357e51e9967b71160fbdee57aa2f6208e597ce6bf87c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "91cc4179b8e098e32bf7b8b6d1e18794a9217687"
+julia_version = "1.10.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "d6d817598e29378d23a279ae491820d3bcbf64dd25f9f9a7900f667045d65a87"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8d5fb8ae96e7f84f023704f212711a7bed17d0e7"
+julia_version = "1.11.1"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "4eb258a7ec23ff9cb45ffe86526e49b44a4b2d8386e9b3ee65f3720cc381f982"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "19684c5a2deb6bba9dd6f74348602cdc002d27a3"
+julia_version = "1.12.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "39758c30f41a685e09595d7eda8e9c72377fec2b00928f0b40f3a8e77e96468e"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff5c95d052fcdd63aaa1db26d49e96f077ebef42"
+julia_version = "1.13.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "0e828402443de3655507c5a8ebd4bfa45fbbb986eb7fdd400960f02fd8544595"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac4a4d4cfb0ed011736149875b6588c01a9fdc37"
+julia_version = "1.14.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "6543f72d27055ac7c15e0c04e4d9383a0cd42133053d91a7eb129642e3037d24"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6999885414f36eab2db75d2863f1c53c800fc282"
+julia_version = "1.15.0"
+libc = "glibc"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "35681e2e8551e25d6156357e51e9967b71160fbdee57aa2f6208e597ce6bf87c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-gnu-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a04183c33a27b7a3a424e39bf6acf153100f8ebe"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1810,12 +2219,77 @@ mpi = "mpiabi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "cdb25961df086217bf897abbc36b47ae29d3fd91c9740c197ae1fd955f6f7234"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "3f5ad98b7f1430b66092d7b25e5a43cd104d98f4123f68d6d57005d6b480ce7b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f610e09f0cc5a0d31546a917c375303db2e081f2"
+git-tree-sha1 = "40f3bb9a69c212da989a5c667651d37b0109def3"
+julia_version = "1.11.1"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "8e6581e9d4fbd8f7b35552c57e86d4f2ce4e84b564fd388a5e8e25e96e8e52c1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d0eee9eac397ced8f59e8c220d77f19a59ee92b8"
+julia_version = "1.12.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "890794e73c73dbbd131fced7c104162020671750fc321ab3dcd3f17f7e055dee"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "156c0e85efa3a215a0aa891cc34a486c4a3349e4"
+julia_version = "1.13.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bd9f7beec507acf0f93b2d6ac26d95d9c4e38046fad14f33e9c98a5b77fa9b1c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "9e6211fb654d2a8ca71b2457afa53772fceb1aeb"
+julia_version = "1.14.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c1be90210a414ded088a31712a9fe48f7f2a39501fb3381e95bdb88bb400f5a8"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6e50a340f267b81586ccd330e0dd62b84bbdca2f"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bf5d2e30d6c9cfb80cccb8833889e6da7bd0d231088bbb94265a96ea1b3a2812"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a04183c33a27b7a3a424e39bf6acf153100f8ebe"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1823,12 +2297,77 @@ mpi = "mpich"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "cdb25961df086217bf897abbc36b47ae29d3fd91c9740c197ae1fd955f6f7234"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "3f5ad98b7f1430b66092d7b25e5a43cd104d98f4123f68d6d57005d6b480ce7b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f610e09f0cc5a0d31546a917c375303db2e081f2"
+git-tree-sha1 = "40f3bb9a69c212da989a5c667651d37b0109def3"
+julia_version = "1.11.1"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "8e6581e9d4fbd8f7b35552c57e86d4f2ce4e84b564fd388a5e8e25e96e8e52c1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d0eee9eac397ced8f59e8c220d77f19a59ee92b8"
+julia_version = "1.12.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "890794e73c73dbbd131fced7c104162020671750fc321ab3dcd3f17f7e055dee"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "156c0e85efa3a215a0aa891cc34a486c4a3349e4"
+julia_version = "1.13.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bd9f7beec507acf0f93b2d6ac26d95d9c4e38046fad14f33e9c98a5b77fa9b1c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "9e6211fb654d2a8ca71b2457afa53772fceb1aeb"
+julia_version = "1.14.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "c1be90210a414ded088a31712a9fe48f7f2a39501fb3381e95bdb88bb400f5a8"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6e50a340f267b81586ccd330e0dd62b84bbdca2f"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bf5d2e30d6c9cfb80cccb8833889e6da7bd0d231088bbb94265a96ea1b3a2812"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a04183c33a27b7a3a424e39bf6acf153100f8ebe"
 julia_version = "1.10.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1836,38 +2375,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "cdb25961df086217bf897abbc36b47ae29d3fd91c9740c197ae1fd955f6f7234"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "3f5ad98b7f1430b66092d7b25e5a43cd104d98f4123f68d6d57005d6b480ce7b"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b359f699f918868fdb41b41eae9854c4bcfa0333"
-julia_version = "1.11.1"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "a883bbb2eee0c02a20efa8d99137162c8cf2e0849e12a2de065720000fac4a0c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b359f699f918868fdb41b41eae9854c4bcfa0333"
-julia_version = "1.11.1"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "a883bbb2eee0c02a20efa8d99137162c8cf2e0849e12a2de065720000fac4a0c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b359f699f918868fdb41b41eae9854c4bcfa0333"
+git-tree-sha1 = "40f3bb9a69c212da989a5c667651d37b0109def3"
 julia_version = "1.11.1"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1875,38 +2388,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "a883bbb2eee0c02a20efa8d99137162c8cf2e0849e12a2de065720000fac4a0c"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "8e6581e9d4fbd8f7b35552c57e86d4f2ce4e84b564fd388a5e8e25e96e8e52c1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "328d05d755c275276f59869c126446a4a0a6a45b"
-julia_version = "1.12.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "bc982417786aad4ec0446f65f9074dde9875c4835ff95afdc55d5b9281c42514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "328d05d755c275276f59869c126446a4a0a6a45b"
-julia_version = "1.12.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "bc982417786aad4ec0446f65f9074dde9875c4835ff95afdc55d5b9281c42514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "328d05d755c275276f59869c126446a4a0a6a45b"
+git-tree-sha1 = "d0eee9eac397ced8f59e8c220d77f19a59ee92b8"
 julia_version = "1.12.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1914,38 +2401,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "bc982417786aad4ec0446f65f9074dde9875c4835ff95afdc55d5b9281c42514"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "890794e73c73dbbd131fced7c104162020671750fc321ab3dcd3f17f7e055dee"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cc241d8fc41f817f32d19f7e8143a8402f60c0e4"
-julia_version = "1.13.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "1568685b8786e3dcfbb1d0290235f63af4fe95f4b174193c081b983586d96511"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "cc241d8fc41f817f32d19f7e8143a8402f60c0e4"
-julia_version = "1.13.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "1568685b8786e3dcfbb1d0290235f63af4fe95f4b174193c081b983586d96511"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "cc241d8fc41f817f32d19f7e8143a8402f60c0e4"
+git-tree-sha1 = "156c0e85efa3a215a0aa891cc34a486c4a3349e4"
 julia_version = "1.13.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1953,38 +2414,12 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "1568685b8786e3dcfbb1d0290235f63af4fe95f4b174193c081b983586d96511"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "bd9f7beec507acf0f93b2d6ac26d95d9c4e38046fad14f33e9c98a5b77fa9b1c"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2303f2afeb4b4f2b54a07c08268ed41b7063f92"
-julia_version = "1.14.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "fd42548691b5e0a7b00479f83695e166aa2d968588750cf1db71f8950256fe1e"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2303f2afeb4b4f2b54a07c08268ed41b7063f92"
-julia_version = "1.14.0"
-libc = "musl"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "linux"
-
-    [[Musica.download]]
-    sha256 = "fd42548691b5e0a7b00479f83695e166aa2d968588750cf1db71f8950256fe1e"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2303f2afeb4b4f2b54a07c08268ed41b7063f92"
+git-tree-sha1 = "9e6211fb654d2a8ca71b2457afa53772fceb1aeb"
 julia_version = "1.14.0"
 libc = "musl"
 libgfortran_version = "5.0.0"
@@ -1992,225 +2427,282 @@ mpi = "openmpi"
 os = "linux"
 
     [[Musica.download]]
-    sha256 = "fd42548691b5e0a7b00479f83695e166aa2d968588750cf1db71f8950256fe1e"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-linux-musl-libgfortran5-cxx11-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "c1be90210a414ded088a31712a9fe48f7f2a39501fb3381e95bdb88bb400f5a8"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.14.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "dc8cdbfaa689e6762c4bd1afc7c0db215eb28cdc"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6e50a340f267b81586ccd330e0dd62b84bbdca2f"
+julia_version = "1.15.0"
+libc = "musl"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "linux"
+
+    [[Musica.download]]
+    sha256 = "bf5d2e30d6c9cfb80cccb8833889e6da7bd0d231088bbb94265a96ea1b3a2812"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-linux-musl-libgfortran5-cxx11-mpi+openmpi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "96ef52e261c148cf617b512af35af596486ad835"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "4840e981426a0200e787fc5b9100e692a0a840438c2fa3fecf2385ef0a3a00c2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.10.0-mpi+mpiabi.tar.gz"
+    sha256 = "d5cd71719c9aa6a4c4d7993ee59a2feeb9a76693e5a81e88521a8878c9faaeb6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "dc8cdbfaa689e6762c4bd1afc7c0db215eb28cdc"
+git-tree-sha1 = "01d5c95a25f745ed56a56c082097a35d7ae40ba2"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "15f7505d6ebd2cb9c1eff1f7b37c1e0b1796fdd47790272fb6049053e6cf774d"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3213d8c8908a1c53c02b9b43264d70f42eca9fdf"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c37f89289ed7b85776408304811732345f12e1ec9fe4bb757dbfd74166a28bd9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "63f08b7359ef4ec5db53677c671761e6a1ed192f"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "4e7cbed2ff25fd7d19240ec0d2d72e9de749c7711e24862f18112525a3d4d4d1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "d5a49b43aed7675fc0351cd834df8b41bca493ba"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "5713fefaddb02ebf9170446d846cb56f664351d9c5ac8a573dae69a3e4fc0d21"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3b7f27e3117ff9d0ff5afa03fec5eb2b1e19ffb7"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpiabi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c7544d1e0ee905b5f3174137f953b4084ef247fca6c57a40261964e192c7d06a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpiabi-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "96ef52e261c148cf617b512af35af596486ad835"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "mpich"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "4840e981426a0200e787fc5b9100e692a0a840438c2fa3fecf2385ef0a3a00c2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.10.0-mpi+mpich.tar.gz"
+    sha256 = "d5cd71719c9aa6a4c4d7993ee59a2feeb9a76693e5a81e88521a8878c9faaeb6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "dc8cdbfaa689e6762c4bd1afc7c0db215eb28cdc"
+git-tree-sha1 = "01d5c95a25f745ed56a56c082097a35d7ae40ba2"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "15f7505d6ebd2cb9c1eff1f7b37c1e0b1796fdd47790272fb6049053e6cf774d"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3213d8c8908a1c53c02b9b43264d70f42eca9fdf"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c37f89289ed7b85776408304811732345f12e1ec9fe4bb757dbfd74166a28bd9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "63f08b7359ef4ec5db53677c671761e6a1ed192f"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "4e7cbed2ff25fd7d19240ec0d2d72e9de749c7711e24862f18112525a3d4d4d1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "d5a49b43aed7675fc0351cd834df8b41bca493ba"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "5713fefaddb02ebf9170446d846cb56f664351d9c5ac8a573dae69a3e4fc0d21"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3b7f27e3117ff9d0ff5afa03fec5eb2b1e19ffb7"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpich"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c7544d1e0ee905b5f3174137f953b4084ef247fca6c57a40261964e192c7d06a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpich-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "96ef52e261c148cf617b512af35af596486ad835"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "4840e981426a0200e787fc5b9100e692a0a840438c2fa3fecf2385ef0a3a00c2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.10.0-mpi+mpitrampoline.tar.gz"
+    sha256 = "d5cd71719c9aa6a4c4d7993ee59a2feeb9a76693e5a81e88521a8878c9faaeb6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "dc8cdbfaa689e6762c4bd1afc7c0db215eb28cdc"
+git-tree-sha1 = "01d5c95a25f745ed56a56c082097a35d7ae40ba2"
+julia_version = "1.11.1"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "15f7505d6ebd2cb9c1eff1f7b37c1e0b1796fdd47790272fb6049053e6cf774d"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.11.1.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3213d8c8908a1c53c02b9b43264d70f42eca9fdf"
+julia_version = "1.12.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c37f89289ed7b85776408304811732345f12e1ec9fe4bb757dbfd74166a28bd9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.12.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "63f08b7359ef4ec5db53677c671761e6a1ed192f"
+julia_version = "1.13.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "4e7cbed2ff25fd7d19240ec0d2d72e9de749c7711e24862f18112525a3d4d4d1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.13.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "d5a49b43aed7675fc0351cd834df8b41bca493ba"
+julia_version = "1.14.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "5713fefaddb02ebf9170446d846cb56f664351d9c5ac8a573dae69a3e4fc0d21"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3b7f27e3117ff9d0ff5afa03fec5eb2b1e19ffb7"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "mpitrampoline"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c7544d1e0ee905b5f3174137f953b4084ef247fca6c57a40261964e192c7d06a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+mpitrampoline-julia_version+1.15.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "96ef52e261c148cf617b512af35af596486ad835"
 julia_version = "1.10.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "4840e981426a0200e787fc5b9100e692a0a840438c2fa3fecf2385ef0a3a00c2"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.10.0-mpi+openmpi.tar.gz"
+    sha256 = "d5cd71719c9aa6a4c4d7993ee59a2feeb9a76693e5a81e88521a8878c9faaeb6"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.10.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "3979e6c108054e61c1c2374846a9211d7585d862"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "572d067262c7146f95d93d3cec0dd59584b14756450b593e62c4c4ff59cd46d3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.11.1-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "3979e6c108054e61c1c2374846a9211d7585d862"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "572d067262c7146f95d93d3cec0dd59584b14756450b593e62c4c4ff59cd46d3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.11.1-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "3979e6c108054e61c1c2374846a9211d7585d862"
-julia_version = "1.11.1"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "572d067262c7146f95d93d3cec0dd59584b14756450b593e62c4c4ff59cd46d3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.11.1-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "3979e6c108054e61c1c2374846a9211d7585d862"
+git-tree-sha1 = "01d5c95a25f745ed56a56c082097a35d7ae40ba2"
 julia_version = "1.11.1"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "572d067262c7146f95d93d3cec0dd59584b14756450b593e62c4c4ff59cd46d3"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.11.1-mpi+openmpi.tar.gz"
+    sha256 = "15f7505d6ebd2cb9c1eff1f7b37c1e0b1796fdd47790272fb6049053e6cf774d"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.11.1.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "63694ca093155ed3529d9c453c331dc7cda01062"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "9163cc42e527bd77bb9aa35b06eb869a1cbb91e36d1975b6d95a49fc96928f06"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "63694ca093155ed3529d9c453c331dc7cda01062"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "9163cc42e527bd77bb9aa35b06eb869a1cbb91e36d1975b6d95a49fc96928f06"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "63694ca093155ed3529d9c453c331dc7cda01062"
-julia_version = "1.12.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "9163cc42e527bd77bb9aa35b06eb869a1cbb91e36d1975b6d95a49fc96928f06"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "63694ca093155ed3529d9c453c331dc7cda01062"
+git-tree-sha1 = "3213d8c8908a1c53c02b9b43264d70f42eca9fdf"
 julia_version = "1.12.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "9163cc42e527bd77bb9aa35b06eb869a1cbb91e36d1975b6d95a49fc96928f06"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.12.0-mpi+openmpi.tar.gz"
+    sha256 = "c37f89289ed7b85776408304811732345f12e1ec9fe4bb757dbfd74166a28bd9"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.12.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "5c0aa25711854454d2a9a633dd96573efdad11c1"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "122de15f62ebac1c4cc8b86c5f1149696e525f3d703b40943344e68cebb9dcf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "5c0aa25711854454d2a9a633dd96573efdad11c1"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "122de15f62ebac1c4cc8b86c5f1149696e525f3d703b40943344e68cebb9dcf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "5c0aa25711854454d2a9a633dd96573efdad11c1"
-julia_version = "1.13.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "122de15f62ebac1c4cc8b86c5f1149696e525f3d703b40943344e68cebb9dcf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "5c0aa25711854454d2a9a633dd96573efdad11c1"
+git-tree-sha1 = "63f08b7359ef4ec5db53677c671761e6a1ed192f"
 julia_version = "1.13.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "122de15f62ebac1c4cc8b86c5f1149696e525f3d703b40943344e68cebb9dcf4"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.13.0-mpi+openmpi.tar.gz"
+    sha256 = "4e7cbed2ff25fd7d19240ec0d2d72e9de749c7711e24862f18112525a3d4d4d1"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.13.0.tar.gz"
 [[Musica]]
 arch = "x86_64"
-git-tree-sha1 = "e52cd2ba22369e8e57bcd7e5e837f03d88060365"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpiabi"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "82e94049bb501a50ebcfbfe28a0814bbcd22a12ee014ba9deccd9269cfe92499"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpiabi.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e52cd2ba22369e8e57bcd7e5e837f03d88060365"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpich"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "82e94049bb501a50ebcfbfe28a0814bbcd22a12ee014ba9deccd9269cfe92499"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpich.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e52cd2ba22369e8e57bcd7e5e837f03d88060365"
-julia_version = "1.14.0"
-libgfortran_version = "5.0.0"
-mpi = "mpitrampoline"
-os = "freebsd"
-
-    [[Musica.download]]
-    sha256 = "82e94049bb501a50ebcfbfe28a0814bbcd22a12ee014ba9deccd9269cfe92499"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+mpitrampoline.tar.gz"
-[[Musica]]
-arch = "x86_64"
-git-tree-sha1 = "e52cd2ba22369e8e57bcd7e5e837f03d88060365"
+git-tree-sha1 = "d5a49b43aed7675fc0351cd834df8b41bca493ba"
 julia_version = "1.14.0"
 libgfortran_version = "5.0.0"
 mpi = "openmpi"
 os = "freebsd"
 
     [[Musica.download]]
-    sha256 = "82e94049bb501a50ebcfbfe28a0814bbcd22a12ee014ba9deccd9269cfe92499"
-    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.17.1+0/Musica.v0.17.1.x86_64-unknown-freebsd-libgfortran5-julia_version+1.14.0-mpi+openmpi.tar.gz"
+    sha256 = "5713fefaddb02ebf9170446d846cb56f664351d9c5ac8a573dae69a3e4fc0d21"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.14.0.tar.gz"
+[[Musica]]
+arch = "x86_64"
+git-tree-sha1 = "3b7f27e3117ff9d0ff5afa03fec5eb2b1e19ffb7"
+julia_version = "1.15.0"
+libgfortran_version = "5.0.0"
+mpi = "openmpi"
+os = "freebsd"
+
+    [[Musica.download]]
+    sha256 = "c7544d1e0ee905b5f3174137f953b4084ef247fca6c57a40261964e192c7d06a"
+    url = "https://github.com/JuliaBinaryWrappers/Musica_jll.jl/releases/download/Musica-v0.19.0+0/Musica.v0.19.0.x86_64-unknown-freebsd-libgfortran5-mpi+openmpi-julia_version+1.15.0.tar.gz"
